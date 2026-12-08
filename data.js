@@ -31,7 +31,7 @@ window.SITE_DATA = {
       text: "조회 결과는 개인정보 보호를 위해 별도로 저장되지 않습니다."
     },
     {
-      text: "선발 결과에 대한 문의는 방송부 담당 선생님께 해 주시기 바랍니다."
+      text: "선발 결과에 대한 문의는 경기고등학교 방송부 인스타그램(<a class=\"notice-link\" href=\"https://www.instagram.com/khbs.official/\" target=\"_blank\" rel=\"noopener noreferrer\">@khbs.official</a>)으로 해 주시기 바랍니다."
     }
   ],
 

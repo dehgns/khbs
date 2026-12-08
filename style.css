@@ -266,6 +266,18 @@ main {
   color: #666d78;
 }
 .info-box strong { color: var(--navy); font-weight: 600; }
+.info-box .notice-link,
+.mini-panel .notice-link {
+  color: var(--navy);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  overflow-wrap: anywhere;
+}
+.info-box .notice-link:hover,
+.mini-panel .notice-link:hover { color: var(--navy-deep); }
+.info-box .notice-link:focus-visible,
+.mini-panel .notice-link:focus-visible { outline: 2px solid #6d86c0; outline-offset: 2px; }
 
 /* ---- 우측 하단 작은 버튼 ---- */
 .panel-notes {
