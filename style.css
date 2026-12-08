@@ -162,6 +162,12 @@ main {
   display: flex;
   align-items: center;
   gap: 12px;
+  min-width: 0;
+}
+.field-group {
+  display: grid;
+  gap: 9px;
+  min-width: 0;
 }
 .field-row label {
   flex: none;
@@ -266,18 +272,15 @@ main {
   color: #666d78;
 }
 .info-box strong { color: var(--navy); font-weight: 600; }
-.info-box .notice-link,
-.mini-panel .notice-link {
+.notice-link {
   color: var(--navy);
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 2px;
   overflow-wrap: anywhere;
 }
-.info-box .notice-link:hover,
-.mini-panel .notice-link:hover { color: var(--navy-deep); }
-.info-box .notice-link:focus-visible,
-.mini-panel .notice-link:focus-visible { outline: 2px solid #6d86c0; outline-offset: 2px; }
+.notice-link:hover { color: var(--navy-deep); }
+.notice-link:focus-visible { outline: 2px solid #6d86c0; outline-offset: 2px; }
 
 /* ---- 우측 하단 작은 버튼 ---- */
 .panel-notes {
@@ -419,6 +422,14 @@ main {
   white-space: pre-line;
 }
 
+.result-contact {
+  margin-top: 18px;
+  font-size: 12.8px;
+  line-height: 1.8;
+  color: #6f757f;
+  text-align: center;
+}
+
 .result-actions {
   display: flex;
   justify-content: center;
@@ -515,6 +526,7 @@ main {
   }
 
   .field-row { gap: 9px; }
+  .field-group { gap: 8px; }
   .field-row label { width: 42px; font-size: 13px; }
   .field-row input { height: 38px; font-size: 15px; }
 
